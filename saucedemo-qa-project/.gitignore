@@ -1,0 +1,17 @@
+# Dependências
+**/node_modules/
+
+# Playwright
+**/playwright-report/
+**/test-results/
+**/blob-report/
+
+# Cypress
+**/videos/
+**/screenshots/
+
+# Ambiente
+**/.env
+
+# Logs
+*.log
